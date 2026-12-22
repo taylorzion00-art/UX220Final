@@ -2,18 +2,27 @@
 <html lang="en">
 
 <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The magic 8 ball</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat&amp;display=swap" />
     <style>
+        #answer {
+            color: red;
+            font-size: 2em;
+            font-family: "Caveat", cursive;
+        }
     </style>
 </head>
 
 <body>
     <h1>The magic 8 ball</h1>
-    <input /><br />
-    <x-magic />
+    <input placeholder="ask me anything" /><br />
+    <x-magic></x-magic>
     <script>
         class Magic8Ball extends HTMLElement{
             connectedCallback(){
-                this.innerHTML = 
+                this.innerHTML =
 `
     <button id="question">Ask</button>
     <p id="answer"></p>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Post action attribute</title>
+</head>
+
+<body>
+    <header>
+        <h1>Post action attribute</h1>
+    </header>
+    <main>
+        <h2>http://localhost:3002/send/</h2>
+        <p>
+            This form will not work on GitHub Pages. The name localhost always means the computer
+            that the browser is running on, so the form data would be sent to port 3002 on the
+            visitor's own computer. Visitors don't have the server program running there, so nothing
+            answers. GitHub Pages can't run the server either, because it only hosts static files
+            (HTML, CSS and JavaScript). This address is only useful for testing on a
+            developer's own machine while the server is running.
+        </p>
+        <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+        <p>
+            This form will work on GitHub Pages, as long as the Heroku app is running. The address is
+            a public one that any browser can reach over the internet, and Heroku runs server code
+            that can receive and process the post. GitHub Pages only has to deliver the page with the
+            form on it. The address also uses https, the same as GitHub Pages, so the data is
+            encrypted when it is sent.
+        </p>
+        <p>
+            Both forms are the same in that they use the post method and send to the /send/ path. The
+            difference is where the server is: one is on a private, local computer and the other is
+            on the public internet.
+        </p>
+    </main>
+    <footer>
+        <p>Comparison of two form action attributes</p>
+    </footer>
+</body>
+
+</html>
